@@ -1,0 +1,6 @@
+{
+  "name": "Jilid — Gabung PDF Cepat & Tajam",
+  "description": "Aplikasi gabung PDF lokal yang ringan, cepat, menjaga ketajaman vektor dengan ukuran ringkas, dilengkapi drag-and-drop, atur urutan, rename, dan unduh instan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

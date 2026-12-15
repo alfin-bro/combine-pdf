@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Jost", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-canvas: #F5F4F0;
+  --color-surface: #FAF9F6;
+  --color-inset: #EEEDE7;
+  --color-ink: #1F1F1D;
+  --color-ink-secondary: #54534E;
+  --color-ink-muted: #76746D;
+  --color-ink-action: #242422;
+  --color-ink-action-hover: #353531;
+  --color-accent: #0B6CFE;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+}
+
+/* 5% opacity architectural grid ornament with smooth gradient edge mask */
+.grid-ornament {
+  background-image:
+    linear-gradient(to right, #1F1F1D 1px, transparent 1px),
+    linear-gradient(to bottom, #1F1F1D 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: -1px -1px;
+  opacity: 0.05;
+  -webkit-mask-image: radial-gradient(
+    ellipse 88% 72% at 50% 22%,
+    #000000 32%,
+    rgba(0, 0, 0, 0.55) 68%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    ellipse 88% 72% at 50% 22%,
+    #000000 32%,
+    rgba(0, 0, 0, 0.55) 68%,
+    transparent 100%
+  );
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
